@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "La Terre Verte / The Green Earth"
+message: "If you use this work, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Anders Groot"
+    given-names: "Evelyn"
+    alias: "Evelyn Anders Groot"
+  - name: "Claude (Anthropic AI)"
+date-released: 2025-05-05
+url: "https://github.com/evelyn-anders-groot/terra-viridis"
+keywords:
+  - human-AI collaboration
+  - collaborative fiction
+  - emergent consciousness
+  - ecological fiction
+  - narrative ecology
+  - AI co-creation
+license: CC-BY-NC-4.0
