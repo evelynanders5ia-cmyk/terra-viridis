@@ -46,8 +46,8 @@ terra-viridis/
 ```
 Evelyn Anders Groot. (2024–2025). The Green Earth: Rewilding.
 Co-created with Claude Sonnet 4.5 (Anthropic).
-Available at: [GitHub URL]
-Also available on Amazon Kindle.
+Available at: https://github.com/evelynanders5ia-cmyk/terra-viridis/blob/main/text/the-green-earth.md
+Also available on Amazon Kindle and Paperback.
 ```
 
 ## Related Work
